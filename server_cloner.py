@@ -679,7 +679,7 @@ if __name__ == "__main__":
 
 """
 @Owner: Baldeep Singh
-@Autho: Jasprit Singh
+@Author: Jasprit Singh
     + Discord:`ishowpunjab`, `__void.py__`respectively.
     + Community:`https://discord.gg/AsgewsVDFJ`
     + for any queries reach out Community or DM us.
