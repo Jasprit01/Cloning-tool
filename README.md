@@ -179,8 +179,6 @@ ServerCloner/
 ├── run.bat            # Windows launcher
 ├── run.sh             # Linux / macOS launcher
 ├── requirements.txt
-├── .gitignore
-├── .gitattributes
 ├── LICENSE
 └── README.md
 ```
